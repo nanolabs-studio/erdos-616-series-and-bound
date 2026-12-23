@@ -1,0 +1,263 @@
+name = "Nano616Review"
+version = "1.0.0"
+defaultTargets = ["PivotFullSeries", "PivotRecentred"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Count46"
+
+[[lean_lib]]
+name = "LocalStar"
+
+[[lean_lib]]
+name = "PivotAnchor"
+
+[[lean_lib]]
+name = "PivotBlock"
+
+[[lean_lib]]
+name = "PivotBoundAll"
+
+[[lean_lib]]
+name = "PivotBudget"
+
+[[lean_lib]]
+name = "PivotCap"
+
+[[lean_lib]]
+name = "PivotCeiling"
+
+[[lean_lib]]
+name = "PivotCross"
+
+[[lean_lib]]
+name = "PivotExtreme"
+
+[[lean_lib]]
+name = "PivotFinite"
+
+[[lean_lib]]
+name = "PivotFloor"
+
+[[lean_lib]]
+name = "PivotFloorNumbered"
+
+[[lean_lib]]
+name = "PivotForce"
+
+[[lean_lib]]
+name = "PivotFour"
+
+[[lean_lib]]
+name = "PivotFourRows"
+
+[[lean_lib]]
+name = "PivotFrame"
+
+[[lean_lib]]
+name = "PivotFrom36"
+
+[[lean_lib]]
+name = "PivotFullCore"
+
+[[lean_lib]]
+name = "PivotFullNumbered"
+
+[[lean_lib]]
+name = "PivotFullSeries"
+
+[[lean_lib]]
+name = "PivotGap"
+
+[[lean_lib]]
+name = "PivotHinge"
+
+[[lean_lib]]
+name = "PivotInitial"
+
+[[lean_lib]]
+name = "PivotJoint"
+
+[[lean_lib]]
+name = "PivotMassSeries"
+
+[[lean_lib]]
+name = "PivotMate"
+
+[[lean_lib]]
+name = "PivotMoment"
+
+[[lean_lib]]
+name = "PivotMomentEnd"
+
+[[lean_lib]]
+name = "PivotMomentFour"
+
+[[lean_lib]]
+name = "PivotMomentFourEnd"
+
+[[lean_lib]]
+name = "PivotMove"
+
+[[lean_lib]]
+name = "PivotNoBalanced"
+
+[[lean_lib]]
+name = "PivotOmit"
+
+[[lean_lib]]
+name = "PivotOrbitEnd"
+
+[[lean_lib]]
+name = "PivotOrbitFour"
+
+[[lean_lib]]
+name = "PivotOrbitSeries"
+
+[[lean_lib]]
+name = "PivotParamAffine"
+
+[[lean_lib]]
+name = "PivotParamAlias"
+
+[[lean_lib]]
+name = "PivotParamBook"
+
+[[lean_lib]]
+name = "PivotParamBridge"
+
+[[lean_lib]]
+name = "PivotParamByte"
+
+[[lean_lib]]
+name = "PivotParamCancel"
+
+[[lean_lib]]
+name = "PivotParamCell"
+
+[[lean_lib]]
+name = "PivotParamClauses"
+
+[[lean_lib]]
+name = "PivotParamConvert"
+
+[[lean_lib]]
+name = "PivotParamDeriv"
+
+[[lean_lib]]
+name = "PivotParamFree"
+
+[[lean_lib]]
+name = "PivotParamInequality"
+
+[[lean_lib]]
+name = "PivotParamMoreTests"
+
+[[lean_lib]]
+name = "PivotParamPairRule"
+
+[[lean_lib]]
+name = "PivotParamPartition"
+
+[[lean_lib]]
+name = "PivotParamPivotTests"
+
+[[lean_lib]]
+name = "PivotParamReject"
+
+[[lean_lib]]
+name = "PivotParamResponse"
+
+[[lean_lib]]
+name = "PivotParamRoots"
+
+[[lean_lib]]
+name = "PivotParamSix"
+
+[[lean_lib]]
+name = "PivotParamTests"
+
+[[lean_lib]]
+name = "PivotParamView"
+
+[[lean_lib]]
+name = "PivotParity"
+
+[[lean_lib]]
+name = "PivotPenultimate"
+
+[[lean_lib]]
+name = "PivotPinned"
+
+[[lean_lib]]
+name = "PivotPool"
+
+[[lean_lib]]
+name = "PivotPrivate"
+
+[[lean_lib]]
+name = "PivotProjection"
+
+[[lean_lib]]
+name = "PivotRecentred"
+
+[[lean_lib]]
+name = "PivotReduction"
+
+[[lean_lib]]
+name = "PivotRelabel"
+
+[[lean_lib]]
+name = "PivotSaturation"
+
+[[lean_lib]]
+name = "PivotSeriesBase"
+
+[[lean_lib]]
+name = "PivotSeriesPart1"
+
+[[lean_lib]]
+name = "PivotSeriesPart2"
+
+[[lean_lib]]
+name = "PivotSeriesPart3"
+
+[[lean_lib]]
+name = "PivotSeriesPart4"
+
+[[lean_lib]]
+name = "PivotSeriesPart5"
+
+[[lean_lib]]
+name = "PivotSeriesResult"
+
+[[lean_lib]]
+name = "PivotStatement"
+
+[[lean_lib]]
+name = "PivotThree"
+
+[[lean_lib]]
+name = "PivotThreeAvoid"
+
+[[lean_lib]]
+name = "PivotTransfer"
+
+[[lean_lib]]
+name = "PivotUpper36"
+
+[[lean_lib]]
+name = "PivotVariance"
+
+[[lean_lib]]
+name = "PivotWalk"
+
+[[lean_lib]]
+name = "PivotWing"
+
+[[lean_lib]]
+name = "Stationary46"
